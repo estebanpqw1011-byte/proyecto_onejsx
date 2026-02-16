@@ -1,0 +1,17 @@
+.header{
+    width:100%;
+    background: linear-gradient(45deg, #073d4c, #297fe8);
+    text-align: center;
+    padding: 15px;
+    justify-items: center;
+}
+.header h1{
+    color: white;
+    font-size: 2.5em;
+    font-family: 'Arial', sans-serif;
+}
+.header img{
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+}
